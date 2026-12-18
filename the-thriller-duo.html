@@ -43,4 +43,11 @@ Results described in our guides are not typical and are not guaranteed. Everythi
 </div></footer>
 <script>digistorePromocode({ "product_id": 793211, "adjust_domain": true });</script>
 <script type="text/javascript" src="https://www.digistore24.com/trusted-badge/50473/sHfyE1ClO1H19tL/salespage"></script>
+<!-- Ad click passthrough to Digistore24 checkout (gclid/gbraid/wbraid/utm) -->
+<script>
+(function(){var k=['gclid','gbraid','wbraid','utm_source','utm_medium','utm_campaign','utm_term','utm_content'];
+var s=new URLSearchParams(location.search),p=[];k.forEach(function(n){var v=s.get(n);if(v)p.push([n,v]);});
+if(!p.length)return;document.querySelectorAll('a[href*="checkout-ds24.com/product/"]').forEach(function(a){
+try{var u=new URL(a.href);p.forEach(function(x){if(!u.searchParams.has(x[0]))u.searchParams.set(x[0],x[1]);});a.href=u.toString();}catch(e){}});})();
+</script>
 </body></html>
